@@ -202,8 +202,8 @@
       SITE_TYPE: 'TAMBOL',
       SEO_TITLE: "ศกร.ระดับตำบลถนนใหญ่",
       SEO_DESCRIPTION: "เว็บไซต์ศูนย์การเรียนรู้ระดับตำบล เรียนรู้ทุกที่ ทุกเวลา ทุกช่วงวัย",
-      MAIN_EXEC_URL: "https://script.google.com/macros/s/AKfycbygja8Rnpxu0LRHqw8JWqevFWDRB-mCKZJSvnrVk2YOGa-SCf3TY_iRm7G0-tmWsWSJQA/exec",
-      STUDENT_PROFILE_EXEC_URL: "https://script.google.com/macros/s/AKfycbwNPYjC-O2zgqfMe_hK-sbN8xgX7vpkpdd7kfwM7-E5KmHw02QME_FuXkAuMHNgFsLS/exec",
+      MAIN_EXEC_URL: "https://script.google.com/macros/s/AKfycbwavmmMAssNJFeGZaIo2jpRi9DOoIPxQ2UZCeFwY7AoH47AU3ExlfGcfL081bfAHXtSqQ/exec",
+      STUDENT_PROFILE_EXEC_URL: "https://script.google.com/macros/s/AKfycbycPtxfGw5DVm5Q6zh6SnV8Nh00y4H4ZB2n6dFDJ-ZM44PfWilSaWQjLzNpKgEJD6Riww/exec",
       CACHE_PREFIX: "LP360:TAMBOL:THANONYAI:"
     }),
     "ngiorai": Object.freeze({
